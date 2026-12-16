@@ -1,0 +1,31 @@
+{
+  "modele": "SimpleImputer(median) + StandardScaler + SMOTETomek + LogisticRegression",
+  "parametres": {
+    "C": 0.01,
+    "l1_ratio": 0,
+    "solver": "saga"
+  },
+  "seuil": 0.5,
+  "variables": [
+    "age",
+    "imc",
+    "tension_sys",
+    "glycemie",
+    "spo2",
+    "frequence_resp",
+    "temperature_c",
+    "douleur_score",
+    "antecedents",
+    "tabac",
+    "sexe",
+    "traitement_actif"
+  ],
+  "test": {
+    "accuracy": 0.7547,
+    "précision": 0.3583,
+    "rappel": 0.7414,
+    "F1": 0.4831,
+    "AUC": 0.8251
+  },
+  "date": "2026-12-16"
+}

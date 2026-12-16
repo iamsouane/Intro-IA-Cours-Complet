@@ -1,0 +1,12 @@
+# Supports du prof (non publiés)
+supports Cours Intro IA/
+Support_prof_*.pdf
+*.pptx
+
+# Fichiers générés
+*.joblib
+*.db
+sorties/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
